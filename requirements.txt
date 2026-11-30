@@ -5,6 +5,4 @@ numpy
 pillow
 rasterio
 pandas
-scikit-learn
-matplotlib
 torch
